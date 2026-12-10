@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Cycle-accurate, pin-level simulator of the WDC W65C02S CPU, plus a pin-waveform-accurate W65C22 VIA (W65C22S behavior), in C# (.NET 10, `net10.0`). Ported from an earlier Java version. Solution file is `Sim6502.slnx` (XML format).
+Cycle-accurate, pin-level simulator of the WDC W65C02S CPU, plus a pin-waveform-accurate W65C22 VIA (W65C22S behavior), in C# (.NET 11, `net11.0`). Ported from an earlier Java version. Solution file is `Sim6502.slnx` (XML format).
 
 Projects:
 - `W65C02S.Engine` - the simulator library.
@@ -34,7 +34,7 @@ dotnet run --project W65C02S.ValidationSuite
 
 The Digisim projects depend on `Digisim.Sdk` / `Digisim.Engine` 1.0.0 from a local NuGet feed at `C:\nuget-local` (see `nuget.config`), produced by Digisim's `scripts/pack-sdk.ps1`. If restore fails for those, the feed is missing; the engine projects build without it. The plugin references `Digisim.Sdk` with `ExcludeAssets="runtime"` because the host supplies it.
 
-CI (`.github/workflows/dotnet.yml`, .NET 10) swaps the local feed for the private GitHub Packages feed `nuget.pkg.github.com/ngdrascal`. After a Digisim version bump, push the new packages there too (`dotnet nuget push <pkg> --source https://nuget.pkg.github.com/ngdrascal/index.json --api-key $(gh auth token)`, token needs `write:packages`) (a brand-new package also needs Sim6502 added under its Manage Actions access settings).
+CI (`.github/workflows/dotnet.yml`, .NET 11) swaps the local feed for the private GitHub Packages feed `nuget.pkg.github.com/ngdrascal`. After a Digisim version bump, push the new packages there too (`dotnet nuget push <pkg> --source https://nuget.pkg.github.com/ngdrascal/index.json --api-key $(gh auth token)`, token needs `write:packages`) (a brand-new package also needs Sim6502 added under its Manage Actions access settings).
 
 ## Engine architecture
 

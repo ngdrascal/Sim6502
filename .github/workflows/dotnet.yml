@@ -20,7 +20,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v4
       with:
-        dotnet-version: 10.0.x
+        dotnet-version: 11.0.x
     # The Digisim packages come from the local folder feed on a dev machine and from the owner's
     # GitHub Packages feed in CI (published from the Digisim repo; this repo needs read access).
     - name: Use GitHub Packages for Digisim

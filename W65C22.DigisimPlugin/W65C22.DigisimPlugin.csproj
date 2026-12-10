@@ -3,7 +3,7 @@
   <!-- A Digisim plugin (Digisim ADR 0009) wrapping W65C22.Engine as a circuit component. Add this
        project's build output folder to the host's Digisim:PluginPaths list to load it. -->
   <PropertyGroup>
-    <TargetFramework>net10.0</TargetFramework>
+    <TargetFramework>net11.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <EnableDynamicLoading>true</EnableDynamicLoading>
