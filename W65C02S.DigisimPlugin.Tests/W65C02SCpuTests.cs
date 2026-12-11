@@ -37,7 +37,7 @@ public class W65C02SCpuTests
         // ASSERT:
         Assert.Equal("W65C02S", descriptor.TypeId);
         Assert.Equal("W65C02S", descriptor.PartName);
-        Assert.Equal("Processors", descriptor.Category);
+        Assert.Equal("Vendors|WDC", descriptor.Category);
         Assert.Equal(typeof(W65C02SCpu).FullName, descriptor.ClassFullName);
         Assert.Equal(15, descriptor.Pins.Count);
         Assert.Equal(16, descriptor.Pins.Single(p => p.Number == 8).BitWidth);

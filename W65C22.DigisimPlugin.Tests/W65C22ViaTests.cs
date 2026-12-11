@@ -39,7 +39,7 @@ public class W65C22ViaTests
         // ASSERT:
         Assert.Equal("W65C22", descriptor.TypeId);
         Assert.Equal("W65C22", descriptor.PartName);
-        Assert.Equal("Peripherals", descriptor.Category);
+        Assert.Equal("Vendors|WDC", descriptor.Category);
         Assert.Equal(typeof(W65C22Via).FullName, descriptor.ClassFullName);
         Assert.Equal(17, descriptor.Pins.Count);
         foreach (var number in new[] { 10, 12, 15 })

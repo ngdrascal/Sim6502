@@ -53,7 +53,7 @@ public class W65C22Via : LogicNode, IRegisterComponent
                 TypeId = TypeUid,
                 PartName = PartName,
                 Description = "WDC W65C22 versatile interface adapter",
-                Category = "Peripherals",
+                Category = "Vendors|WDC",
                 ClassFullName = typeof(W65C22Via).FullName!,
                 Presentation = new ComponentPresentation { Shape = "simple", Height = 10, Width = 4 }
             }

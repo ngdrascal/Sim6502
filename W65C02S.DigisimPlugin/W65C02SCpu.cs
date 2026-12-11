@@ -73,7 +73,7 @@ public class W65C02SCpu : LogicNode, IRegisterComponent
                 TypeId = TypeUid,
                 PartName = PartName,
                 Description = "WDC W65C02S 8-bit microprocessor",
-                Category = "Processors",
+                Category = "Vendors|WDC",
                 ClassFullName = typeof(W65C02SCpu).FullName!,
                 Presentation = new ComponentPresentation { Shape = "simple", Height = 9, Width = 4 }
             }
